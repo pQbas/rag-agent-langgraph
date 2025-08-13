@@ -1,0 +1,47 @@
+Percy Brayam Cubas Muñoz
+pcubasm1@gmail.com | +51991029727 | linkedin.com/in/percy-cubas | github.com/percy-cubas
+
+Perfil
+Soy un profesional apasionado por la inteligencia artificial y el desarrollo de software. Mi habilidad para
+adaptarme e integrar tecnologías emergentes en proyectos reales me ha permitido resolver problemas en diversas
+industrias, como la robótica, la agroindustria y el desarrollo web.
+Poseo experiencia en el Desarrollo Web (frontend y backend), Prompt Engineering, Machine Learning y Visión por
+computadora. A su vez poseo conocimientos sobre el uso de los servicios de AWS EC2, AWS Lambda Functions,
+AWS SageMaker, AWS Bedrock para la creación de soluciones de Generative AI.
+Me considero una persona comprometida con la mejora continua y la innovación. Me gusta estar siempre a la
+vanguardia de las tecnologías y disfruto enfrentando desafíos que me permitan crecer y aplicar mis habilidades en
+Generative AI y Deep Learning.
+
+Skills
+Cloud: AWS EC2, AWS Lambda Functions, AWS SageMaker, AWS Bedrock
+Lenguajes de programación: Python, JavaScript, NodeJS, C++
+Frameworks: DJango, ReactJS, Flask
+Librerias: Pytorch, Pytest, Langchain, Langgraph
+Databases: PostresSQL, MySQL
+Tools: Git/Github, Linux
+Certificados
+AWS Skillbuilder
+• Introduction to Generative AI - Art of the Possible
+→ link: https://drive.google.com/file/d/1e-Afl4NcXIvl3L_fShq9K7EKmJ9hXkLK/view?usp=sharing
+• Planning a Generative AI Project
+→ link: https://drive.google.com/file/d/1TufaA77UALlUp6DhipgdiqcV_j6Ksjj8/view?usp=sharing
+• Amazon Bedrock Getting Started
+→ link: https://drive.google.com/file/d/1OeqTAFB5NBZlXF6OWJ72sMP0Eab08_Cr/view?usp=sharing
+• Foundations of Prompt Engineering
+→ link: https://drive.google.com/file/d/1eLqXEVEQ-W01oTpNMhov_QQddnnn4xzw/view?usp=sharing
+• Building Generative AI Aplications Using Amazon Bedrock
+→ link: https://drive.google.com/file/d/125cLg8p20q1lFEqsnF1d7Fwzg00B1Oxk/view?usp=sharing
+• Developing Machine Learning Solutions
+→ link: https://drive.google.com/file/d/1WjDMuNDvDRM8Aqt_fZ4qYngDcd3LRw7M/view?usp=sharing
+
+Experiencia
+AI Implementation Engineer, YaVendió
+Diciembre 2024 – Actualidad
+• Creación y modificación de prompts en LangSmith según lógica de negocio de cada cliente.
+• Carga de multimedia a Azure Blob Service y configuración de su envio por palabras clave.
+• Automatización de extracción de datos (precio, descripción, nombre) de productos desde catálogos (PDF) en
+formatos estructurados (tablas CSV) mediante Python, LangChain y servicios LLMs (API ChatGPT, API Claude).
+• Automatización de proceso de actualización de converaciones en LangSmith mediante Python y API de
+LangSmith.
+• Automatización de proceso de eliminación de conversaciones mediante Python.
+• Automatización de pruebas locales mediante Python, LangGraph, Postgres y LLM-APIs (ChatGPT, Claude).
